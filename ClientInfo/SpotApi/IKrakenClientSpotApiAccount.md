@@ -1,3 +1,5 @@
+### IKrakenClientSpotApiAccount
+`KrakenClient > SpotApi > Account`  
 *[generated documentation]*  
 *Kraken account endpoints. Account endpoints include balance info, withdraw/deposit info and requesting and account settings*
   

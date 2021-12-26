@@ -1,3 +1,5 @@
+### IKrakenClientSpotApi
+`KrakenClient > SpotApi `  
 *[generated documentation]*  
 *Spot API endpoints*
   

@@ -1,3 +1,5 @@
+### IKrakenSocketClientSpotStreams
+`KrakenClient > SpotApi > SpotStreams`  
 *[generated documentation]*  
 *Spot streams*
   

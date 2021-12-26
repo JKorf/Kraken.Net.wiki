@@ -1,3 +1,5 @@
+### IKrakenClientSpotApiTrading
+`KrakenClient > SpotApi > Trading`  
 *[generated documentation]*  
 *Kraken trading endpoints, placing and mananging orders.*
   
