@@ -1,4 +1,3 @@
-### IKrakenSocketClient
 *[generated documentation]*  
 *Client for accessing the Kraken websocket API.*
   

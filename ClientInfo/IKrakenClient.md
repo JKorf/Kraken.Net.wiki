@@ -1,4 +1,3 @@
-### IKrakenClient
 *[generated documentation]*  
 *Client for accessing the Kraken API.*
   

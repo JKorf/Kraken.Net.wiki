@@ -1,6 +1,5 @@
-### IKrakenClientSpotApiExchangeData
-`KrakenClient > SpotApi > ExchangeData`  
 *[generated documentation]*  
+`KrakenClient > SpotApi > ExchangeData`  
 *Kraken exchange data endpoints. Exchange data includes market data (tickers, order books, etc) and system status.*
   
 
